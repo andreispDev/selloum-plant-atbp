@@ -1,0 +1,2 @@
+# Visitors should not open these files directly
+Require all denied
